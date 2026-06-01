@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manifiesto · 1.er Congreso Internacional de Arquitectura y Futuro del Hábitat 2026 · UASD</title>
+<meta name="description" content="Firma el Manifiesto del 1.er Congreso Internacional de Arquitectura y Futuro del Hábitat 2026 de la UASD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --purple: #534AB7;
+    --purple-light: #EEEDFE;
+    --purple-mid: #AFA9EC;
+    --purple-dark: #3C3489;
+    --text-primary: #1a1a2e;
+    --text-secondary: #4a4a6a;
+    --text-tertiary: #888;
+    --bg: #ffffff;
+    --bg-secondary: #f7f7fb;
+    --border: rgba(0,0,0,0.1);
+    --border-strong: rgba(0,0,0,0.2);
+    --green-bg: #EAF3DE;
+    --green-border: #C0DD97;
+    --green-text: #27500A;
+    --red-bg: #FCEBEB;
+    --red-border: #F09595;
+    --red-text: #A32D2D;
+    --radius: 8px;
+    --radius-lg: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text-primary: #f0f0f8;
+      --text-secondary: #b0b0cc;
+      --text-tertiary: #777;
+      --bg: #12121f;
+      --bg-secondary: #1c1c2e;
+      --border: rgba(255,255,255,0.1);
+      --border-strong: rgba(255,255,255,0.2);
+      --purple-light: #2a2660;
+      --purple-mid: #6b64c4;
+    }
+  }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text-primary); line-height: 1.6; }
+  .page { max-width: 780px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+  /* COVER */
+  .cover { text-align: center; padding: 4rem 1rem 3rem; border-bottom: 0.5px solid var(--border); margin-bottom: 3rem; }
+  .cover-label { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 1.25rem; }
+  .cover-title { font-size: 48px; font-weight: 500; color: var(--text-primary); line-height: 1; margin-bottom: 1rem; letter-spacing: -.5px; }
+  .cover-sub { font-size: 17px; font-weight: 500; color: var(--text-primary); margin-bottom: .5rem; line-height: 1.4; }
+  .cover-tagline { font-size: 13px; font-style: italic; color: var(--text-tertiary); margin-top: 1rem; }
+  .cover-bar { width: 40px; height: 3px; background: var(--purple); border-radius: 2px; margin: 1.5rem auto 0; }
+
+  /* SECTIONS */
+  .section { margin-bottom: 2.5rem; }
+  .section-title { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 1rem; padding-bottom: .5rem; border-bottom: 0.5px solid var(--border); }
+  .body-text { font-size: 14.5px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem; }
+  .bold-q { font-size: 15px; font-weight: 500; color: var(--text-primary); line-height: 1.7; margin-bottom: 1rem; padding: 1rem 1.25rem; border-left: 3px solid var(--purple); background: var(--purple-light); border-radius: 0 var(--radius) var(--radius) 0; }
+  .divider { border: none; border-top: 0.5px solid var(--border); margin: 2.5rem 0; }
+
+  /* CREED */
+  .creed-list { display: flex; flex-direction: column; gap: 10px; }
+  .creed-item { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--text-secondary); line-height: 1.6; padding: 12px 16px; background: var(--bg-secondary); border-radius: var(--radius); border-left: 2.5px solid var(--purple); }
+  .creed-item i { color: var(--purple); font-size: 17px; margin-top: 1px; flex-shrink: 0; }
+
+  /* RESEARCH */
+  .research-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .research-tag { font-size: 12.5px; color: var(--text-secondary); padding: 9px 13px; background: var(--bg-secondary); border-radius: var(--radius); border: 0.5px solid var(--border); display: flex; align-items: center; gap: 9px; }
+  .research-tag i { font-size: 15px; color: var(--text-tertiary); flex-shrink: 0; }
+
+  /* COMMITS */
+  .commit-list { display: flex; flex-direction: column; gap: 10px; }
+  .commit-item { display: flex; gap: 14px; padding: 13px 16px; background: var(--bg-secondary); border-radius: var(--radius); }
+  .commit-num { font-size: 11px; font-weight: 500; color: var(--purple); background: var(--purple-light); width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .commit-text { font-size: 14px; color: var(--text-secondary); line-height: 1.65; }
+  .commit-text strong { color: var(--text-primary); font-weight: 500; }
+
+  /* CLOSING */
+  .closing { text-align: center; padding: 2.5rem 1.5rem; background: var(--bg-secondary); border-radius: var(--radius-lg); margin-bottom: 2.5rem; }
+  .closing p { font-size: 15px; color: var(--text-secondary); line-height: 2; }
+  .closing .big { font-size: 17px; font-weight: 500; color: var(--text-primary); margin-top: 1rem; line-height: 1.8; }
+
+  /* SIGN SECTION */
+  .sign-section { border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 2rem; margin-bottom: 2.5rem; }
+  .live-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: #0F6E56; background: #E1F5EE; padding: 5px 12px; border-radius: 20px; margin-bottom: 1.5rem; }
+  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #1D9E75; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
+  .sign-intro { font-size: 14px; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1.75rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group label { font-size: 12px; color: var(--text-secondary); font-weight: 500; }
+  .form-group input, .form-group select {
+    width: 100%; font-size: 14px; padding: 9px 13px;
+    border: 0.5px solid var(--border-strong); border-radius: var(--radius);
+    background: var(--bg); color: var(--text-primary);
+    outline: none; transition: border-color .15s;
+    font-family: 'Inter', sans-serif;
+  }
+  .form-group input:focus, .form-group select:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(83,74,183,.12); }
+  .canvas-label { font-size: 12px; color: var(--text-secondary); font-weight: 500; margin-bottom: 6px; }
+  .canvas-wrap { border: 0.5px solid var(--border-strong); border-radius: var(--radius); overflow: hidden; background: #fff; margin-bottom: 6px; }
+  canvas { display: block; cursor: crosshair; touch-action: none; width: 100%; height: 120px; }
+  .canvas-hint { font-size: 11px; color: var(--text-tertiary); margin-bottom: 1rem; }
+  .sig-actions { display: flex; gap: 8px; margin-bottom: 1.25rem; }
+  .btn { padding: 9px 18px; font-size: 13.5px; border-radius: var(--radius); cursor: pointer; border: 0.5px solid var(--border-strong); background: var(--bg); color: var(--text-primary); display: inline-flex; align-items: center; gap: 7px; font-family: 'Inter', sans-serif; transition: background .15s; }
+  .btn:hover { background: var(--bg-secondary); }
+  .btn-primary { background: var(--purple); color: #fff; border-color: var(--purple); font-weight: 500; }
+  .btn-primary:hover { background: var(--purple-dark); border-color: var(--purple-dark); }
+  .btn-primary:disabled { background: var(--purple-mid); border-color: var(--purple-mid); cursor: not-allowed; }
+  .btn-danger { color: var(--red-text); }
+  .btn-danger:hover { background: var(--red-bg); }
+  .checkbox-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 1.5rem; font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; }
+  .checkbox-row input { margin-top: 3px; flex-shrink: 0; width: 15px; height: 15px; accent-color: var(--purple); }
+  .btn-submit { width: 100%; padding: 13px; justify-content: center; font-size: 15px; border-radius: var(--radius); }
+  .toast { display: none; padding: 13px 16px; font-size: 14px; border-radius: var(--radius); margin-top: 1rem; align-items: center; gap: 10px; }
+  .toast.ok { background: var(--green-bg); border: 0.5px solid var(--green-border); color: var(--green-text); }
+  .toast.err { background: var(--red-bg); border: 0.5px solid var(--red-border); color: var(--red-text); }
+  .toast i { font-size: 19px; }
+
+  /* SIGNATORIES */
+  .counter { background: var(--bg-secondary); border-radius: var(--radius); padding: 1.1rem 1.4rem; margin-top: 1rem; display: flex; align-items: center; gap: 14px; }
+  .counter i { font-size: 26px; color: var(--purple); }
+  .counter-num { font-size: 24px; font-weight: 500; }
+  .counter-label { font-size: 12px; color: var(--text-tertiary); }
+  .sig-list { display: flex; flex-direction: column; gap: 8px; margin-top: 1rem; }
+  .sig-card { display: flex; align-items: center; gap: 12px; padding: 11px 15px; background: var(--bg-secondary); border-radius: var(--radius); font-size: 13.5px; }
+  .sig-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--purple-light); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; color: var(--purple); flex-shrink: 0; }
+  .sig-info { flex: 1; min-width: 0; }
+  .sig-name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sig-meta { font-size: 11.5px; color: var(--text-tertiary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sig-time { font-size: 11px; color: var(--text-tertiary); flex-shrink: 0; }
+  .empty-state { text-align: center; padding: 2.5rem; color: var(--text-tertiary); font-size: 13.5px; }
+  .empty-state i { font-size: 30px; display: block; margin-bottom: .75rem; }
+  .footer { text-align: center; padding: 2.5rem 0 1rem; border-top: 0.5px solid var(--border); margin-top: 1rem; font-size: 12px; color: var(--text-tertiary); line-height: 2; }
+  .spinner { display: inline-block; width: 15px; height: 15px; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 560px) {
+    .cover-title { font-size: 36px; }
+    .form-row { grid-template-columns: 1fr; }
+    .research-grid { grid-template-columns: 1fr; }
+    .page { padding: 1.5rem 1rem 3rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="cover">
+    <div class="cover-label">Universidad Autónoma de Santo Domingo · UASD</div>
+    <div class="cover-title">MANIFIESTO</div>
+    <div class="cover-sub">1.er Congreso Internacional de Arquitectura<br>y Futuro del Hábitat 2026</div>
+    <div class="cover-tagline">Repensar el territorio · Transformar la ciudad · Construir el futuro</div>
+    <div class="cover-bar"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Contexto</div>
+    <p class="body-text">Vivimos un momento determinante para la humanidad. El mundo atraviesa profundas transformaciones ambientales, sociales, económicas y tecnológicas que redefinen nuestras formas de vivir, producir y habitar. Las ciudades crecen a ritmo acelerado; el cambio climático, las desigualdades urbanas y la fragilidad ambiental exigen replantear los modelos tradicionales de planificación y desarrollo.</p>
+    <p class="bold-q">Las preguntas fundamentales de nuestro tiempo ya no son únicamente cuánto construir, sino cómo construir mejor; cómo habitar con dignidad; cómo regenerar nuestros territorios; cómo hacer nuestras ciudades más resilientes, inclusivas y sostenibles.</p>
+    <p class="body-text">La arquitectura y el urbanismo enfrentan una responsabilidad histórica: responder a estos desafíos desde una visión interdisciplinaria, humana y transformadora. Desde la <strong>Escuela de Arquitectura de la UASD</strong>, convocamos a la academia, instituciones públicas, sector privado, investigadores, profesionales y estudiantes a asumir un compromiso común con el futuro de nuestras ciudades y territorios.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-title">Declaramos</div>
+    <div class="creed-list">
+      <div class="creed-item"><i class="ti ti-building-community"></i>Creemos en ciudades más humanas, democráticas e inclusivas.</div>
+      <div class="creed-item"><i class="ti ti-heart-handshake"></i>Creemos en una arquitectura comprometida con las personas, la equidad y el bienestar colectivo.</div>
+      <div class="creed-item"><i class="ti ti-map-2"></i>Creemos que el territorio es un sistema vivo donde convergen identidad, cultura, naturaleza y oportunidades.</div>
+      <div class="creed-item"><i class="ti ti-leaf"></i>Creemos que la sostenibilidad no es una alternativa, sino una responsabilidad ética y profesional.</div>
+      <div class="creed-item"><i class="ti ti-cpu"></i>Creemos que la innovación tecnológica debe fortalecer la vida humana y mejorar la calidad de nuestras ciudades.</div>
+      <div class="creed-item"><i class="ti ti-microscope"></i>Creemos en la investigación aplicada como instrumento para comprender y transformar las realidades territoriales.</div>
+      <div class="creed-item"><i class="ti ti-school"></i>Creemos en una academia activa, abierta y comprometida con la transformación social.</div>
+      <div class="creed-item"><i class="ti ti-users-group"></i>Creemos en el poder de la participación y de la inteligencia colectiva.</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-title">Líneas de investigación propuestas</div>
+    <div class="research-grid">
+      <div class="research-tag"><i class="ti ti-device-desktop-analytics"></i>Ciudades inteligentes y transformación digital</div>
+      <div class="research-tag"><i class="ti ti-cloud-storm"></i>Arquitectura resiliente y cambio climático</div>
+      <div class="research-tag"><i class="ti ti-alert-triangle"></i>Gestión integral del riesgo urbano</div>
+      <div class="research-tag"><i class="ti ti-home-heart"></i>Vivienda social y justicia espacial</div>
+      <div class="research-tag"><i class="ti ti-route"></i>Movilidad y sistemas urbanos sostenibles</div>
+      <div class="research-tag"><i class="ti ti-building"></i>Regeneración y revitalización urbana</div>
+      <div class="research-tag"><i class="ti ti-trees"></i>Infraestructura verde y soluciones naturales</div>
+      <div class="research-tag"><i class="ti ti-wave-sine"></i>Paisaje, costas y borde marítimo</div>
+      <div class="research-tag"><i class="ti ti-brain"></i>Inteligencia artificial y arquitectura</div>
+      <div class="research-tag"><i class="ti ti-columns"></i>Patrimonio, identidad y memoria urbana</div>
+      <div class="research-tag"><i class="ti ti-arrows-split-2"></i>Gobernanza territorial y participación</div>
+      <div class="research-tag"><i class="ti ti-topology-complex"></i>Ecosistemas digitales de planificación</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-title">Compromisos</div>
+    <div class="commit-list">
+      <div class="commit-item"><div class="commit-num">1</div><div class="commit-text"><strong>Observatorio del Futuro del Hábitat</strong> — investigaciones, indicadores y seguimiento permanente de desafíos urbanos.</div></div>
+      <div class="commit-item"><div class="commit-num">2</div><div class="commit-text"><strong>Red internacional de cooperación académica</strong> — universidades, gobiernos locales y organismos multilaterales.</div></div>
+      <div class="commit-item"><div class="commit-num">3</div><div class="commit-text"><strong>Investigación interdisciplinaria</strong> — arquitectura, urbanismo, ciencias sociales, ambiente y tecnología.</div></div>
+      <div class="commit-item"><div class="commit-num">4</div><div class="commit-text"><strong>Nuevas tecnologías e inteligencia artificial</strong> para planificación y gestión territorial.</div></div>
+      <div class="commit-item"><div class="commit-num">5</div><div class="commit-text"><strong>Laboratorios urbanos y formación continua</strong> — estudiantes conectados con problemáticas reales del territorio.</div></div>
+      <div class="commit-item"><div class="commit-num">6</div><div class="commit-text"><strong>Políticas públicas</strong> orientadas a ciudades resilientes, inclusivas y sostenibles.</div></div>
+      <div class="commit-item"><div class="commit-num">7</div><div class="commit-text"><strong>Pasaporte del Congreso</strong> — sus propuestas se convertirán en memoria técnica y agenda de acción futura.</div></div>
+      <div class="commit-item"><div class="commit-num">8</div><div class="commit-text"><strong>Alianza academia–Estado–sociedad–sector privado</strong> para construir soluciones colaborativas.</div></div>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p>Hoy no concluimos un evento.<br>Hoy abrimos una agenda.<br>Hoy sembramos preguntas.<br>Hoy iniciamos una red de ideas.</p>
+    <div class="big">El futuro del hábitat se investiga.<br>Se piensa. Se diseña. Se construye.<br>Y comienza hoy.</div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="sign-section">
+    <div class="section-title"><i class="ti ti-pen"></i> Firma tu compromiso</div>
+    <div class="live-badge"><span class="live-dot"></span> Conectado a Google Sheets · UASD 2026</div>
+    <p class="sign-intro">Al firmar, te comprometes a promover una arquitectura más humana, sostenible e inclusiva, y a contribuir activamente a la construcción de territorios resilientes y ciudades orientadas al bienestar colectivo.</p>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="sigName">Nombre completo *</label>
+        <input type="text" id="sigName" placeholder="Ej. Ana García Pérez" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label for="sigRole">Perfil</label>
+        <select id="sigRole">
+          <option value="">Selecciona tu perfil</option>
+          <option>Estudiante de Arquitectura</option>
+          <option>Arquitecto/a profesional</option>
+          <option>Docente / Investigador/a</option>
+          <option>Urbanista / Planificador/a</option>
+          <option>Funcionario/a público/a</option>
+          <option>Sector privado</option>
+          <option>Ciudadano/a interesado/a</option>
+          <option>Otro</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="sigInst">Institución / Universidad</label>
+        <input type="text" id="sigInst" placeholder="Ej. UASD / INTEC / Gobierno">
+      </div>
+      <div class="form-group">
+        <label for="sigCity">Ciudad, País</label>
+        <input type="text" id="sigCity" placeholder="Ej. Santo Domingo, RD">
+      </div>
+    </div>
+
+    <div class="canvas-label">Firma manuscrita *</div>
+    <div class="canvas-wrap">
+      <canvas id="sigCanvas"></canvas>
+    </div>
+    <div class="canvas-hint">Dibuja tu firma con el ratón o con el dedo en móvil</div>
+    <div class="sig-actions">
+      <button class="btn btn-danger" id="clearBtn"><i class="ti ti-eraser"></i> Borrar firma</button>
+    </div>
+
+    <div class="checkbox-row">
+      <input type="checkbox" id="consentCheck">
+      <label for="consentCheck">Acepto que mi nombre, perfil e institución sean incluidos en el registro público de signatarios de este Manifiesto.</label>
+    </div>
+
+    <button class="btn btn-primary btn-submit" id="submitBtn">
+      <i class="ti ti-check"></i> Firmar el Manifiesto
+    </button>
+    <div class="toast" id="toast"><i></i><span id="toastMsg"></span></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Signatarios</div>
+    <div class="counter">
+      <i class="ti ti-users"></i>
+      <div>
+        <div class="counter-num" id="sigCount">—</div>
+        <div class="counter-label">personas han firmado este Manifiesto</div>
+      </div>
+      <button class="btn" id="refreshBtn" style="margin-left:auto" title="Actualizar"><i class="ti ti-refresh"></i></button>
+    </div>
+    <div class="sig-list" id="sigList">
+      <div class="empty-state"><i class="ti ti-loader"></i>Cargando signatarios…</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Escuela de Arquitectura · Facultad de Ingeniería y Arquitectura<br>
+    Universidad Autónoma de Santo Domingo (UASD) · 2026
+  </div>
+
+</div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwXvydly3bPVlHdtNBxlR5yC2Y497hVBEaF00Y2HqO33D-DWqaCrHSsJgyfhceSE1h6/exec";
+
+// Canvas setup
+const canvas = document.getElementById('sigCanvas');
+const ctx = canvas.getContext('2d');
+let drawing = false, hasSig = false;
+
+function resizeCanvas() {
+  const w = canvas.parentElement.offsetWidth;
+  canvas.width = w * window.devicePixelRatio;
+  canvas.height = 120 * window.devicePixelRatio;
+  canvas.style.width = w + 'px';
+  canvas.style.height = '120px';
+  ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+  ctx.strokeStyle = '#1a1a2e';
+  ctx.lineWidth = 2;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+}
+resizeCanvas();
+window.addEventListener('resize', () => { resizeCanvas(); hasSig = false; });
+
+function pos(e) {
+  const r = canvas.getBoundingClientRect();
+  const cl = e.touches ? e.touches[0] : e;
+  return { x: cl.clientX - r.left, y: cl.clientY - r.top };
+}
+canvas.addEventListener('mousedown', e => { drawing = true; const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); });
+canvas.addEventListener('mousemove', e => { if (!drawing) return; const p = pos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); hasSig = true; });
+canvas.addEventListener('mouseup', () => drawing = false);
+canvas.addEventListener('mouseleave', () => drawing = false);
+canvas.addEventListener('touchstart', e => { e.preventDefault(); drawing = true; const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); }, { passive: false });
+canvas.addEventListener('touchmove', e => { e.preventDefault(); if (!drawing) return; const p = pos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); hasSig = true; }, { passive: false });
+canvas.addEventListener('touchend', () => drawing = false);
+document.getElementById('clearBtn').addEventListener('click', () => { ctx.clearRect(0, 0, canvas.width, canvas.height); hasSig = false; });
+
+function initials(n) { return n.trim().split(' ').slice(0, 2).map(w => w[0]?.toUpperCase() || '').join('') || '?'; }
+
+function renderList(rows) {
+  const list = document.getElementById('sigList');
+  document.getElementById('sigCount').textContent = rows.length;
+  if (!rows.length) {
+    list.innerHTML = '<div class="empty-state"><i class="ti ti-signature"></i>Aún no hay firmas. ¡Sé el primero!</div>';
+    return;
+  }
+  list.innerHTML = rows.slice().reverse().map(r => `
+    <div class="sig-card">
+      <div class="sig-avatar">${initials(r.nombre || '?')}</div>
+      <div class="sig-info">
+        <div class="sig-name">${r.nombre || ''}</div>
+        <div class="sig-meta">${[r.perfil, r.institucion, r.ciudad].filter(Boolean).join(' · ')}</div>
+      </div>
+      <div class="sig-time">${String(r.fecha || '').split(',')[0]}</div>
+    </div>`).join('');
+}
+
+function showToast(msg, ok = true) {
+  const t = document.getElementById('toast');
+  const ic = t.querySelector('i');
+  document.getElementById('toastMsg').textContent = msg;
+  t.className = 'toast ' + (ok ? 'ok' : 'err');
+  ic.className = 'ti ' + (ok ? 'ti-circle-check' : 'ti-circle-x');
+  t.style.display = 'flex';
+  if (ok) setTimeout(() => t.style.display = 'none', 5000);
+}
+
+async function loadSignatories() {
+  try {
+    const res = await fetch(SCRIPT_URL + '?action=get');
+    const data = await res.json();
+    if (data.rows) renderList(data.rows);
+  } catch {
+    document.getElementById('sigList').innerHTML = '<div class="empty-state"><i class="ti ti-wifi-off"></i>No se pudo conectar. Intenta más tarde.</div>';
+  }
+}
+
+document.getElementById('refreshBtn').addEventListener('click', loadSignatories);
+loadSignatories();
+
+document.getElementById('submitBtn').addEventListener('click', async () => {
+  const name = document.getElementById('sigName').value.trim();
+  const role = document.getElementById('sigRole').value;
+  const inst = document.getElementById('sigInst').value.trim();
+  const city = document.getElementById('sigCity').value.trim();
+  const consent = document.getElementById('consentCheck').checked;
+  const btn = document.getElementById('submitBtn');
+
+  if (!name) { document.getElementById('sigName').focus(); showToast('Por favor escribe tu nombre completo.', false); return; }
+  if (!hasSig) { showToast('Por favor dibuja tu firma antes de continuar.', false); return; }
+  if (!consent) { showToast('Debes aceptar el consentimiento para firmar.', false); return; }
+
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span> Guardando…';
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: 'POST',
+      body: JSON.stringify({ nombre: name, perfil: role, institucion: inst, ciudad: city, firma: canvas.toDataURL('image/png') }),
+      headers: { 'Content-Type': 'text/plain' }
+    });
+    showToast(`¡Gracias, ${name}! Tu firma ha sido registrada.`);
+    document.getElementById('sigName').value = '';
+    document.getElementById('sigRole').value = '';
+    document.getElementById('sigInst').value = '';
+    document.getElementById('sigCity').value = '';
+    document.getElementById('consentCheck').checked = false;
+    ctx.clearRect(0, 0, canvas.width, canvas.height); hasSig = false;
+    setTimeout(loadSignatories, 2000);
+  } catch {
+    showToast('Error al guardar. Verifica la conexión.', false);
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="ti ti-check"></i> Firmar el Manifiesto';
+  }
+});
+</script>
+</body>
+</html>
